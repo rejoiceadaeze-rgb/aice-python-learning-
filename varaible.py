@@ -1,0 +1,2 @@
+name = "rejoice"
+print(name)
